@@ -231,7 +231,7 @@ async def general_http_exception_handler(request: Request, exception: StarletteH
 async def general_exception_handler(request: Request, exception: RequestValidationError):
     
     if request.url.path.startswith("/api"):
-        return await Request_validationError_exception_handlers(request, exception)
+        return await request_validation_exception_handler  (request, exception)
     
     ##html response   
     return templates.TemplateResponse(

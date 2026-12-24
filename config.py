@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     )
     
     database_url: str
+    test_database_url: SecretStr | None = None
     
     secret_key: SecretStr
     algorithm: str = "HS256"
